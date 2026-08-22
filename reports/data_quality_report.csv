@@ -1,0 +1,8 @@
+Metric,Value
+Records Before Cleaning,2235
+Records After Cleaning,2202
+Duplicates Removed,32
+Missing Values Before Cleaning,99
+Invalid Negative Sales,42
+Invalid Quantity Records,0
+Sales Outliers Capped,18

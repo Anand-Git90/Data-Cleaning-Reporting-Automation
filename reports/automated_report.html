@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Automated Data Quality & Sales Report</title>
+<style>
+body{font-family:Arial,sans-serif;margin:40px;background:#f7f7f7}
+.card{background:white;padding:20px;margin:15px 0;border-radius:8px}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #ddd;padding:8px;text-align:left}
+img{max-width:900px;width:100%;margin:10px 0}
+</style></head><body>
+<h1>Automated Data Quality & Sales Report</h1>
+<div class="card"><h2>Data Quality</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Metric</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Records Before Cleaning</td>
+      <td>2235</td>
+    </tr>
+    <tr>
+      <td>Records After Cleaning</td>
+      <td>2202</td>
+    </tr>
+    <tr>
+      <td>Duplicates Removed</td>
+      <td>32</td>
+    </tr>
+    <tr>
+      <td>Missing Values Before Cleaning</td>
+      <td>99</td>
+    </tr>
+    <tr>
+      <td>Invalid Negative Sales</td>
+      <td>42</td>
+    </tr>
+    <tr>
+      <td>Invalid Quantity Records</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>Sales Outliers Capped</td>
+      <td>18</td>
+    </tr>
+  </tbody>
+</table></div>
+<div class="card"><h2>Business Summary</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Metric</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Total Revenue</td>
+      <td>9439885.67</td>
+    </tr>
+    <tr>
+      <td>Average Order Value</td>
+      <td>4286.959886</td>
+    </tr>
+    <tr>
+      <td>Total Orders</td>
+      <td>2202</td>
+    </tr>
+    <tr>
+      <td>Total Units Sold</td>
+      <td>8773</td>
+    </tr>
+    <tr>
+      <td>Top Category</td>
+      <td>Electronics</td>
+    </tr>
+    <tr>
+      <td>Top Region</td>
+      <td>West</td>
+    </tr>
+    <tr>
+      <td>Top Product</td>
+      <td>Laptop</td>
+    </tr>
+  </tbody>
+</table></div>
+<div class="card"><h2>Key Insight</h2>
+<p><b>Electronics</b> is the highest-revenue category and <b>West</b> is the highest-revenue region.</p>
+<p>Cleaning removed duplicates, handled missing values, standardized inconsistent text, converted dates/numbers, and capped extreme sales outliers using the IQR method.</p></div>
+<div class="card"><h2>Visual Summaries</h2>
+<img src="../visualizations/missing_values.png"><br>
+<img src="../visualizations/sales_by_category.png"><br>
+<img src="../visualizations/monthly_sales.png"><br>
+<img src="../visualizations/sales_by_region.png">
+</div>
+</body></html>
